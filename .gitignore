@@ -1,0 +1,6 @@
+# İşletim Sistemi ve Editör Dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
